@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-10
+- **KennyShared 2.0.1**: `Core.Migrate` always leaves `db.settings` as a table, also when SavedVariables come from a newer version (downgrade) or a migration fails, so loading settings can no longer error. Self-check test covers both cases.
+
 ## 2026-10-18
 ### For players
 - **New: FarmTracker 0.1.0**: gold/hour for farming sessions, with top items and a "this spot vs your best" verdict.
